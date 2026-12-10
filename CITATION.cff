@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+message: "If you use this research or its implementation, please cite this repository."
+title: "HERA: Human Embryo Recognition Assistant"
+authors:
+  - family-names: Gandhari
+    given-names: Anvita
+version: "1.0.0"
+type: software
+abstract: "An independent student research project investigating adaptive embryo localization, visual foundation models, uncertainty estimation, and selective prediction for embryo morphological assessment."
+keywords:
+  - embryo morphology
+  - in vitro fertilization
+  - deep learning
+  - computer vision
+  - uncertainty estimation
+  - selective prediction
+  - explainable machine learning
+  - DINOv2
+  - DINOv3

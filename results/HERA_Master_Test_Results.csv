@@ -1,0 +1,23 @@
+Metric,Estimate,95% CI Lower,95% CI Upper,Bootstrap Resamples
+Overall accuracy,0.622951,0.571038,0.672131,10000
+Balanced accuracy,0.601774,0.549688,0.653739,10000
+Macro F1,0.602234,0.549092,0.651628,10000
+Quadratic weighted kappa,0.857948,0.818275,0.891027,10000
+Within-one-class accuracy,0.942623,0.918033,0.964481,10000
+Mean absolute class error,0.448087,0.382514,0.516393,10000
+Severe error rate,0.057377,0.035519,0.081967,10000
+Selective coverage,0.456284,0.404372,0.508197,10000
+Selective accuracy,0.808383,0.748228,0.865855,10000
+Selective macro F1,0.717851,0.626327,0.793858,10000
+Selective within-one-class accuracy,0.970060,0.941860,0.993865,10000
+Selective severe error rate,0.029940,0.006135,0.058140,10000
+Selective accuracy gain,0.185432,0.132924,0.238685,10000
+Relative classification error reduction,0.491799,0.356853,0.626081,10000
+Severe error capture,0.761905,0.571429,0.939439,10000
+Error detection AUROC,0.721650,0.668236,0.772879,10000
+Area under risk-coverage curve,0.204770,0.161884,0.252232,10000
+ECE before calibration,0.060910,0.040193,0.110866,10000
+ECE after calibration,0.055622,0.039304,0.109537,10000
+ECE reduction,0.005289,-0.029687,0.031074,10000
+NLL reduction,0.002781,-0.003437,0.008576,10000
+Brier score reduction,0.001286,-0.001400,0.003863,10000

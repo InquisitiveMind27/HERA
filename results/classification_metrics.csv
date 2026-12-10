@@ -1,0 +1,2 @@
+samples,correct_predictions,incorrect_predictions,accuracy,balanced_accuracy,macro_f1,weighted_f1,cohen_kappa,quadratic_weighted_kappa,within_one_class_accuracy,mean_absolute_class_error,severe_errors,severe_error_rate
+366,228,138,0.6229508196721312,0.6017744927095392,0.6022341458783792,0.6263032099385195,0.52299192520187,0.8579475462286407,0.9426229508196722,0.44808743169398907,21,0.05737704918032787
