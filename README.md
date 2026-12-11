@@ -2,12 +2,6 @@
 
 ### Helping automated embryo assessment recognize when it needs a second opinion
 
-![Research](https://img.shields.io/badge/Status-Research%20Prototype-blue)
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![PyTorch](https://img.shields.io/badge/Framework-PyTorch-orange)
-![Experiments](https://img.shields.io/badge/Experimental%20Runs-220-green)
-![Ablations](https://img.shields.io/badge/Ablation%20Studies-9-green)
-
 ## About HERA
 
 HERA is an independent student research project that explores
