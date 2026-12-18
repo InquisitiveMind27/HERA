@@ -1,0 +1,46 @@
+﻿# Private research data
+data/
+datasets/
+private/
+secrets/
+
+# Model weights and cached features
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+
+# Private archives
+*.zip
+*.tar
+*.gz
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Individual research records
+*predictions.csv
+*manifest.csv
+*localization_results*.csv
+*bootstrap_samples.csv
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
